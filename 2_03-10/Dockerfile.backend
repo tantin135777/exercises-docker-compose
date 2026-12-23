@@ -6,6 +6,8 @@ WORKDIR /usr/src/app
 
 COPY example-app/backend .
 
+ENV PORT=8080
+
 RUN go build && chmod +x ./server
 
 CMD ["./server"]
