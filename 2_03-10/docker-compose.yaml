@@ -1,0 +1,9 @@
+services:
+ frontend:
+  image: bhttin/example_frontend
+  ports:
+   - 5001:5001
+ backend:
+  image: bhttin/example_backend
+  ports:
+   - 8080:8080
